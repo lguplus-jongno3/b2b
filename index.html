@@ -1,0 +1,1147 @@
+```html
+
+<!DOCTYPE html>
+
+<html lang="ko">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>유플러스 종로직영점 | 법인 휴대폰 가입 & 기업 한방에 yo</title>
+
+    <!-- Tailwind CSS -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome Icons -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts: Noto Sans KR & Inter -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <script>
+
+        tailwind.config = {
+
+            theme: {
+
+                extend: {
+
+                    fontFamily: {
+
+                        sans: ['"Noto Sans KR"', 'Inter', 'sans-serif'],
+
+                    },
+
+                    colors: {
+
+                        uplus: {
+
+                            DEFAULT: '#D9267B', // 부드럽고 가독성 좋은 마젠타
+
+                            dark: '#B51763',
+
+                            light: '#FFF5F9',   // 매우 연한 마젠타 파스텔 배경
+
+                            pastel: '#FCE7F1',  // 파스텔 핑크 포인트
+
+                            border: '#F7D1E2',  // 은은한 파스텔 테두리
+
+                        },
+
+                        kakao: '#FEE500',
+
+                        naver: '#03C75A',
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+    <style>
+
+        html { scroll-behavior: smooth; }
+
+        body {
+
+            background-color: #f8f4f6; /* 은은한 파스텔 그레이 배경 */
+
+            color: #1f2937;
+
+            -webkit-tap-highlight-color: transparent;
+
+        }
+
+        /* 모바일 뷰 컨테이너 (최대 480px 중앙 정렬) */
+
+        .mobile-container {
+
+            max-width: 480px;
+
+            margin: 0 auto;
+
+            background-color: #ffffff;
+
+            min-height: 100vh;
+
+            box-shadow: 0 4px 24px rgba(217, 38, 123, 0.06);
+
+            position: relative;
+
+            padding-bottom: 84px; /* 하단 고정 바 여백 */
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+​
+
+    <div class="mobile-container">
+
+        <!-- 0. 상단 고정 헤더 (로고 & 전화번호) -->
+
+        <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-uplus-border px-4 py-3 flex items-center justify-between">
+
+            <div class="flex items-center gap-1.5">
+
+                <span class="font-black text-uplus text-lg tracking-tight">LG U+</span>
+
+                <span class="font-bold text-gray-900 text-sm">종로직영점</span>
+
+                <span class="bg-uplus-pastel text-uplus text-[10px] font-bold px-2 py-0.5 rounded-full">법인</span>
+
+            </div>
+
+            <a href="tel:01084001672" class="flex items-center gap-1.5 bg-uplus text-white text-xs font-bold px-3 py-2 rounded-xl active:scale-95 transition">
+
+                <i class="fa-solid fa-phone text-[10px]"></i>
+
+                <span>010-8400-1672</span>
+
+            </a>
+
+        </header>
+
+​
+
+        <!-- 1. 히어로 섹션 (법인폰 가입 & 소개 중심) -->
+
+        <section class="bg-white px-5 pt-9 pb-8">
+
+            <div>
+
+                <div class="text-uplus font-bold text-xs tracking-tight mb-3">
+
+                    유플러스 종로직영점 법인 회선
+
+                </div>
+
+​
+
+                <h1 class="text-[28px] font-black text-gray-900 leading-snug tracking-tight mb-3">
+
+                    직원이 바뀌어도,<br>
+
+                    <span class="text-uplus">업무용 번호는 회사에.</span>
+
+                </h1>
+
+​
+
+                <p class="text-sm text-gray-600 leading-relaxed mb-7">
+
+                    회사 명의 업무폰으로<br>
+
+                    고객 연락과 통신비를 안전하게 관리하세요.
+
+                </p>
+
+​
+
+                <!-- 바로가기 카드 2종 (참고 이미지 스타일) -->
+
+                <div class="space-y-3">
+
+                    <a href="#why-corporate" class="flex items-center justify-between bg-[#F0F6FF] border border-[#DCEBFF] rounded-2xl px-5 py-5 active:scale-[0.99] transition">
+
+                        <div>
+
+                            <div class="font-extrabold text-gray-900 text-base leading-snug">
+
+                                법인폰이<br>왜 필요할까요?
+
+                            </div>
+
+                        </div>
+
+                        <div class="w-12 h-12 rounded-2xl bg-white text-blue-500 flex items-center justify-center text-2xl shadow-sm shrink-0">
+
+                            <i class="fa-solid fa-circle-question"></i>
+
+                        </div>
+
+                    </a>
+
+​
+
+                    <a href="#discount-yo" class="flex items-center justify-between bg-uplus-light border border-uplus-border rounded-2xl px-5 py-5 active:scale-[0.99] transition">
+
+                        <div>
+
+                            <div class="font-extrabold text-gray-900 text-base leading-snug">
+
+                                기업 한방에 yo<br>할인 혜택 확인하기
+
+                            </div>
+
+                        </div>
+
+                        <div class="w-12 h-12 rounded-2xl bg-white text-uplus flex items-center justify-center text-2xl shadow-sm shrink-0">
+
+                            <i class="fa-solid fa-tags"></i>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 2. 신뢰 지표 배너 -->
+
+        <section class="px-4 pb-2 relative z-20">
+
+            <div class="bg-white rounded-2xl border border-uplus-border p-4 grid grid-cols-3 divide-x divide-uplus-pastel text-center shadow-sm">
+
+                <div>
+
+                    <div class="text-uplus font-black text-lg">100%</div>
+
+                    <div class="text-[11px] text-gray-600 font-medium mt-0.5">본사 직영 공식인증</div>
+
+                </div>
+
+                <div>
+
+                    <div class="text-gray-900 font-black text-lg">1:1 전담</div>
+
+                    <div class="text-[11px] text-gray-600 font-medium mt-0.5">기업 맞춤 컨설팅</div>
+
+                </div>
+
+                <div>
+
+                    <div class="text-gray-900 font-black text-lg">당일개통</div>
+
+                    <div class="text-[11px] text-gray-600 font-medium mt-0.5">방문/비대면 지원</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 2.5. 왜 법인폰을 써야 하는가? -->
+
+        <section id="why-corporate" class="px-5 pt-12 pb-2 scroll-mt-16">
+
+            <div class="text-center mb-6">
+
+                <span class="text-uplus font-bold text-xs tracking-wider uppercase">Why Corporate Phone?</span>
+
+                <h2 class="text-2xl font-black text-gray-900 mt-1">
+
+                    법인회사에서<br>
+
+                    <span class="text-uplus">법인폰을 써야 하는 이유</span>
+
+                </h2>
+
+                <p class="text-xs text-gray-500 mt-2">
+
+                    아직도 임직원 개인폰으로 업무 보시나요?<br>
+
+                    기업의 자산 보호와 비용 절감을 위해 법인폰은 필수입니다.
+
+                </p>
+
+            </div>
+
+​
+
+            <div class="space-y-3">
+
+                <!-- 이유 1: 고객 DB 및 영업 자산 보호 -->
+
+                <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3.5">
+
+                    <div class="w-10 h-10 rounded-xl bg-uplus-light text-uplus flex items-center justify-center shrink-0 text-base">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-sm">고객 DB 유출 방지 & 업무 연속성</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            담당자가 퇴사하거나 이직해도 회사 명의 번호는 그대로 유지되어, 소중한 거래처 연락처와 고객 자산을 안전하게 지킬 수 있습니다.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+​
+
+                <!-- 이유 2: 투명한 비용처리 및 절세 -->
+
+                <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3.5">
+
+                    <div class="w-10 h-10 rounded-xl bg-uplus-light text-uplus flex items-center justify-center shrink-0 text-base">
+
+                        <i class="fa-solid fa-receipt"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-sm">100% 법인 비용처리 & 절세 효과</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            개인폰 통신비 정산의 번거로움 없이, 법인 명의 전자세금계산서 발행 및 법인카드 자동이체로 깔끔한 경비 처리가 가능합니다.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+​
+
+                <!-- 이유 3: 임직원 사생활 보호 & 워라밸 -->
+
+                <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3.5">
+
+                    <div class="w-10 h-10 rounded-xl bg-uplus-light text-uplus flex items-center justify-center shrink-0 text-base">
+
+                        <i class="fa-solid fa-user-lock"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-sm">임직원 사생활 보호 & 업무 분리</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            개인 번호 노출 부담을 줄이고, 퇴근 후나 휴일의 업무 연락으로부터 직원의 워라밸을 지켜주어 업무 만족도가 높아집니다.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+​
+
+                <!-- 이유 4: 기업 신뢰도 및 회선 통합 관리 -->
+
+                <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3.5">
+
+                    <div class="w-10 h-10 rounded-xl bg-uplus-light text-uplus flex items-center justify-center shrink-0 text-base">
+
+                        <i class="fa-solid fa-building-circle-check"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-sm">기업 신뢰도 상승 & 통합 관리</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            공식 법인 회선 사용으로 대외 신뢰도가 높아지며, 여러 대의 단말기와 요금 내역을 하나의 통합 청구서로 손쉽게 관리할 수 있습니다.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 3. 핵심 혜택: 기업 한방에 yo 할인 안내 -->
+
+        <section id="discount-yo" class="px-5 pt-12 pb-10 scroll-mt-16">
+
+            <div class="text-center mb-6">
+
+                <span class="text-uplus font-bold text-xs tracking-wider uppercase">Corporate Discount</span>
+
+                <h2 class="text-2xl font-black text-gray-900 mt-1">
+
+                    법인도 할인받는<br>
+
+                    <span class="text-uplus">기업 한방에 yo</span> 혜택
+
+                </h2>
+
+                <p class="text-xs text-gray-600 mt-2">
+
+                    기업 인터넷/전화와 법인 휴대폰을 결합하면<br>매월 고정 통신비가 파격적으로 절감됩니다.
+
+                </p>
+
+            </div>
+
+​
+
+            <!-- 할인 카드 1 -->
+
+            <div class="bg-uplus-light border border-uplus-border rounded-2xl p-5 mb-3">
+
+                <div class="flex items-start gap-3">
+
+                    <div class="w-10 h-10 rounded-xl bg-uplus text-white flex items-center justify-center shrink-0 text-lg">
+
+                        <i class="fa-solid fa-percent"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-base">법인 휴대폰 매월 요금 할인</h3>
+
+                        <p class="text-xs text-gray-700 mt-1 leading-relaxed">
+
+                            기업용 인터넷과 법인 명의 휴대폰을 결합 시, 회선당 매월 기본료 할인 혜택을 제공합니다. (요금제별 차등 적용)
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+​
+
+            <!-- 할인 카드 2 -->
+
+            <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-3">
+
+                <div class="flex items-start gap-3">
+
+                    <div class="w-10 h-10 rounded-xl bg-uplus-pastel text-uplus flex items-center justify-center shrink-0 text-lg">
+
+                        <i class="fa-solid fa-users-gear"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-base">다회선 추가 결합 & 맞춤 설계</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            임직원 업무용 폰, 영업용 폰, 대표님 세컨드 폰까지 회선 수에 맞는 최적의 요금제와 공시지원금/선택약정을 비교해 드립니다.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+​
+
+            <!-- 할인 카드 3 -->
+
+            <div class="bg-white border border-gray-200 rounded-2xl p-5">
+
+                <div class="flex items-start gap-3">
+
+                    <div class="w-10 h-10 rounded-xl bg-uplus-pastel text-uplus flex items-center justify-center shrink-0 text-lg">
+
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-base">간편한 법인 비용처리 지원</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            세금계산서 발행 및 법인카드 자동이체 세팅으로 경리·회계 담당자님의 업무 부담을 완벽하게 덜어드립니다.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 4. 가입 가능 법인 휴대폰 유형 -->
+
+        <section class="bg-uplus-light border-y border-uplus-border px-5 py-10">
+
+            <div class="mb-6">
+
+                <span class="text-uplus font-bold text-xs tracking-wider uppercase">Service Guide</span>
+
+                <h2 class="text-xl font-black text-gray-900 mt-1">이런 기업에 강력 추천합니다</h2>
+
+            </div>
+
+​
+
+            <div class="grid grid-cols-2 gap-3">
+
+                <div class="bg-white p-4 rounded-2xl border border-uplus-border">
+
+                    <i class="fa-solid fa-briefcase text-uplus text-xl mb-2"></i>
+
+                    <h4 class="font-bold text-sm text-gray-900">1인 법인 / 스타트업</h4>
+
+                    <p class="text-[11px] text-gray-600 mt-1">업무·개인 번호 분리 및 초기 통신비 절감</p>
+
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-uplus-border">
+
+                    <i class="fa-solid fa-headset text-uplus text-xl mb-2"></i>
+
+                    <h4 class="font-bold text-sm text-gray-900">영업 / CS 전담팀</h4>
+
+                    <p class="text-[11px] text-gray-600 mt-1">통화·문자 무제한 요금제 다회선 대량 개통</p>
+
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-uplus-border">
+
+                    <i class="fa-solid fa-mobile-screen-button text-uplus text-xl mb-2"></i>
+
+                    <h4 class="font-bold text-sm text-gray-900">최신 스마트폰 교체</h4>
+
+                    <p class="text-[11px] text-gray-600 mt-1">갤럭시·아이폰 최신 기종 기업 특판 조건</p>
+
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-uplus-border">
+
+                    <i class="fa-solid fa-sim-card text-uplus text-xl mb-2"></i>
+
+                    <h4 class="font-bold text-sm text-gray-900">자급제 유심 단독</h4>
+
+                    <p class="text-[11px] text-gray-600 mt-1">기존 단말기 그대로 번호이동·신규 개통</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 5. 법인 가입 진행 절차 -->
+
+        <section class="px-5 py-10">
+
+            <div class="text-center mb-6">
+
+                <span class="text-uplus font-bold text-xs tracking-wider uppercase">Process</span>
+
+                <h2 class="text-xl font-black text-gray-900 mt-1">빠르고 간편한 가입 절차</h2>
+
+            </div>
+
+​
+
+            <div class="space-y-3">
+
+                <div class="flex items-center gap-4 bg-white border border-gray-200 rounded-2xl p-4">
+
+                    <span class="w-8 h-8 rounded-full bg-uplus text-white font-black text-sm flex items-center justify-center shrink-0">1</span>
+
+                    <div>
+
+                        <h4 class="font-bold text-sm text-gray-900">상담 신청 (전화 / 카톡 / 톡톡)</h4>
+
+                        <p class="text-xs text-gray-600">필요 회선 수, 희망 단말기 및 요금제 상담</p>
+
+                    </div>
+
+                </div>
+
+                <div class="flex items-center gap-4 bg-white border border-gray-200 rounded-2xl p-4">
+
+                    <span class="w-8 h-8 rounded-full bg-uplus-pastel text-uplus font-black text-sm flex items-center justify-center shrink-0">2</span>
+
+                    <div>
+
+                        <h4 class="font-bold text-sm text-gray-900">기업 한방에 yo 맞춤 견적 안내</h4>
+
+                        <p class="text-xs text-gray-600">결합 할인 적용된 최저 월 납부액 견적서 발송</p>
+
+                    </div>
+
+                </div>
+
+                <div class="flex items-center gap-4 bg-white border border-gray-200 rounded-2xl p-4">
+
+                    <span class="w-8 h-8 rounded-full bg-uplus-pastel text-uplus font-black text-sm flex items-center justify-center shrink-0">3</span>
+
+                    <div>
+
+                        <h4 class="font-bold text-sm text-gray-900">구비서류 확인 및 개통 진행</h4>
+
+                        <p class="text-xs text-gray-600">사업자등록증, 인감증명서 등 확인 후 신속 개통</p>
+
+                    </div>
+
+                </div>
+
+                <div class="flex items-center gap-4 bg-white border border-gray-200 rounded-2xl p-4">
+
+                    <span class="w-8 h-8 rounded-full bg-uplus-pastel text-uplus font-black text-sm flex items-center justify-center shrink-0">4</span>
+
+                    <div>
+
+                        <h4 class="font-bold text-sm text-gray-900">단말기 수령 및 사후 관리</h4>
+
+                        <p class="text-xs text-gray-600">종로직영점 방문 수령 또는 퀵/택배 안전 발송</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 3. 핵심 혜택: 기업 한방에 yo 할인 안내 -->
+
+        <section class="px-5 pt-12 pb-10">
+
+            <div class="text-center mb-6">
+
+                <span class="text-uplus font-bold text-xs tracking-wider uppercase">Corporate Discount</span>
+
+                <h2 class="text-2xl font-black text-gray-900 mt-1">
+
+                    법인도 할인받는<br>
+
+                    <span class="text-gradient">기업 한방에 yo</span> 혜택
+
+                </h2>
+
+                <p class="text-xs text-gray-500 mt-2">
+
+                    기업 인터넷/전화와 법인 휴대폰을 결합하면<br>매월 고정 통신비가 파격적으로 절감됩니다.
+
+                </p>
+
+            </div>
+
+​
+
+            <!-- 할인 카드 1 -->
+
+            <div class="bg-uplus-light border border-pink-100 rounded-2xl p-5 mb-3">
+
+                <div class="flex items-start gap-3">
+
+                    <div class="w-10 h-10 rounded-xl bg-uplus text-white flex items-center justify-center shrink-0 text-lg">
+
+                        <i class="fa-solid fa-percent"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-base">법인 휴대폰 매월 요금 할인</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            기업용 인터넷과 법인 명의 휴대폰을 결합 시, 회선당 매월 기본료 할인 혜택을 제공합니다. (요금제별 차등 적용)
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+​
+
+            <!-- 할인 카드 2 -->
+
+            <div class="bg-gray-50 border border-gray-100 rounded-2xl p-5 mb-3">
+
+                <div class="flex items-start gap-3">
+
+                    <div class="w-10 h-10 rounded-xl bg-gray-900 text-white flex items-center justify-center shrink-0 text-lg">
+
+                        <i class="fa-solid fa-users-gear"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-base">다회선 추가 결합 & 맞춤 설계</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            임직원 업무용 폰, 영업용 폰, 대표님 세컨드 폰까지 회선 수에 맞는 최적의 요금제와 공시지원금/선택약정을 비교해 드립니다.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+​
+
+            <!-- 할인 카드 3 -->
+
+            <div class="bg-gray-50 border border-gray-100 rounded-2xl p-5">
+
+                <div class="flex items-start gap-3">
+
+                    <div class="w-10 h-10 rounded-xl bg-purple-600 text-white flex items-center justify-center shrink-0 text-lg">
+
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="font-bold text-gray-900 text-base">간편한 법인 비용처리 지원</h3>
+
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+
+                            세금계산서 발행 및 법인카드 자동이체 세팅으로 경리·회계 담당자님의 업무 부담을 완벽하게 덜어드립니다.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 4. 가입 가능 법인 휴대폰 유형 -->
+
+        <section class="bg-gray-50 px-5 py-10">
+
+            <div class="mb-6">
+
+                <span class="text-uplus font-bold text-xs tracking-wider uppercase">Service Guide</span>
+
+                <h2 class="text-xl font-black text-gray-900 mt-1">이런 기업에 강력 추천합니다</h2>
+
+            </div>
+
+​
+
+            <div class="grid grid-cols-2 gap-3">
+
+                <div class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm">
+
+                    <i class="fa-solid fa-briefcase text-uplus text-xl mb-2"></i>
+
+                    <h4 class="font-bold text-sm text-gray-900">1인 법인 / 스타트업</h4>
+
+                    <p class="text-[11px] text-gray-500 mt-1">업무·개인 번호 분리 및 초기 통신비 절감</p>
+
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm">
+
+                    <i class="fa-solid fa-headset text-uplus text-xl mb-2"></i>
+
+                    <h4 class="font-bold text-sm text-gray-900">영업 / CS 전담팀</h4>
+
+                    <p class="text-[11px] text-gray-500 mt-1">통화·문자 무제한 요금제 다회선 대량 개통</p>
+
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm">
+
+                    <i class="fa-solid fa-mobile-screen-button text-uplus text-xl mb-2"></i>
+
+                    <h4 class="font-bold text-sm text-gray-900">최신 스마트폰 교체</h4>
+
+                    <p class="text-[11px] text-gray-500 mt-1">갤럭시·아이폰 최신 기종 기업 특판 조건</p>
+
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm">
+
+                    <i class="fa-solid fa-sim-card text-uplus text-xl mb-2"></i>
+
+                    <h4 class="font-bold text-sm text-gray-900">자급제 유심 단독</h4>
+
+                    <p class="text-[11px] text-gray-500 mt-1">기존 단말기 그대로 번호이동·신규 개통</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 5. 법인 가입 진행 절차 -->
+
+        <section class="px-5 py-10">
+
+            <div class="text-center mb-6">
+
+                <span class="text-uplus font-bold text-xs tracking-wider uppercase">Process</span>
+
+                <h2 class="text-xl font-black text-gray-900 mt-1">빠르고 간편한 가입 절차</h2>
+
+            </div>
+
+​
+
+            <div class="space-y-3">
+
+                <div class="flex items-center gap-4 bg-white border border-gray-100 rounded-2xl p-4 shadow-sm">
+
+                    <span class="w-8 h-8 rounded-full bg-uplus text-white font-black text-sm flex items-center justify-center shrink-0">1</span>
+
+                    <div>
+
+                        <h4 class="font-bold text-sm text-gray-900">상담 신청 (전화 / 카톡 / 톡톡)</h4>
+
+                        <p class="text-xs text-gray-500">필요 회선 수, 희망 단말기 및 요금제 상담</p>
+
+                    </div>
+
+                </div>
+
+                <div class="flex items-center gap-4 bg-white border border-gray-100 rounded-2xl p-4 shadow-sm">
+
+                    <span class="w-8 h-8 rounded-full bg-gray-900 text-white font-black text-sm flex items-center justify-center shrink-0">2</span>
+
+                    <div>
+
+                        <h4 class="font-bold text-sm text-gray-900">기업 한방에 yo 맞춤 견적 안내</h4>
+
+                        <p class="text-xs text-gray-500">결합 할인 적용된 최저 월 납부액 견적서 발송</p>
+
+                    </div>
+
+                </div>
+
+                <div class="flex items-center gap-4 bg-white border border-gray-100 rounded-2xl p-4 shadow-sm">
+
+                    <span class="w-8 h-8 rounded-full bg-gray-900 text-white font-black text-sm flex items-center justify-center shrink-0">3</span>
+
+                    <div>
+
+                        <h4 class="font-bold text-sm text-gray-900">구비서류 확인 및 개통 진행</h4>
+
+                        <p class="text-xs text-gray-500">사업자등록증, 인감증명서 등 확인 후 신속 개통</p>
+
+                    </div>
+
+                </div>
+
+                <div class="flex items-center gap-4 bg-white border border-gray-100 rounded-2xl p-4 shadow-sm">
+
+                    <span class="w-8 h-8 rounded-full bg-gray-900 text-white font-black text-sm flex items-center justify-center shrink-0">4</span>
+
+                    <div>
+
+                        <h4 class="font-bold text-sm text-gray-900">단말기 수령 및 사후 관리</h4>
+
+                        <p class="text-xs text-gray-500">종로직영점 방문 수령 또는 퀵/택배 안전 발송</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 6. 매장 채널 바로가기 (블로그, 공식몰) -->
+
+        <section class="bg-gray-50 px-5 py-8 border-t border-gray-100">
+
+            <h3 class="font-bold text-gray-900 text-sm mb-3 text-center">더 많은 정보와 후기를 확인해 보세요</h3>
+
+            <div class="flex flex-col gap-2.5">
+
+                <a href="https://m.blog.naver.com/PostList.naver?blogId=jonglo3ga&tab=1" target="_blank" class="flex items-center justify-between bg-white border border-gray-200 rounded-xl px-4 py-3.5 shadow-sm active:bg-gray-50 transition">
+
+                    <div class="flex items-center gap-3">
+
+                        <span class="w-8 h-8 rounded-lg bg-naver/10 text-naver flex items-center justify-center font-black">B</span>
+
+                        <div class="text-left">
+
+                            <div class="font-bold text-sm text-gray-900">종로직영점 공식 네이버 블로그</div>
+
+                            <div class="text-[11px] text-gray-500">실제 법인 개통 사례 및 최신 소식 보기</div>
+
+                        </div>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right text-gray-400 text-xs"></i>
+
+                </a>
+
+                <a href="https://m.lguplus.com/main" target="_blank" class="flex items-center justify-between bg-white border border-gray-200 rounded-xl px-4 py-3.5 shadow-sm active:bg-gray-50 transition">
+
+                    <div class="flex items-center gap-3">
+
+                        <span class="w-8 h-8 rounded-lg bg-uplus/10 text-uplus flex items-center justify-center font-black text-xs">U+</span>
+
+                        <div class="text-left">
+
+                            <div class="font-bold text-sm text-gray-900">LG U+ 공식 홈페이지</div>
+
+                            <div class="text-[11px] text-gray-500">전체 요금제 및 최신 단말기 스펙 확인</div>
+
+                        </div>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right text-gray-400 text-xs"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+​
+
+        <!-- 7. 매장 정보 및 오시는 길 (Footer) -->
+
+        <footer class="bg-gray-900 text-gray-300 px-5 pt-9 pb-10 text-xs">
+
+            <div class="flex items-center gap-2 mb-4">
+
+                <span class="bg-uplus text-white font-black text-[11px] px-2 py-0.5 rounded-full">LG U+</span>
+
+                <span class="text-white font-bold text-base">유플러스 종로직영점</span>
+
+            </div>
+
+​
+
+            <div class="space-y-2 leading-relaxed">
+
+                <p><strong class="text-white">매장 위치 :</strong> 서울특별시 종로구 종로 117-1 (종로3가역 1번출구 바로 앞)</p>
+
+                <p><strong class="text-white">상담 전화 :</strong> <a href="tel:01084001672" class="text-pink-400 font-bold underline underline-offset-2">010-8400-1672</a></p>
+
+                <p><strong class="text-white">상담 업무 :</strong> 법인 휴대폰 신규·번호이동·기기변경 / 기업 한방에 yo 결합</p>
+
+            </div>
+
+​
+
+            <div class="mt-5 pt-5 border-t border-gray-800 flex gap-2">
+
+                <button onclick="copyAddress()" class="flex-1 bg-gray-800 hover:bg-gray-700 text-white py-2.5 rounded-xl font-medium transition flex items-center justify-center gap-1.5">
+
+                    <i class="fa-regular fa-copy"></i>
+
+                    <span>주소 복사</span>
+
+                </button>
+
+                <a href="tel:01084001672" class="flex-1 bg-uplus hover:bg-uplus-dark text-white py-2.5 rounded-xl font-bold transition flex items-center justify-center gap-1.5">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <span>전화 걸기</span>
+
+                </a>
+
+            </div>
+
+​
+
+            <p class="text-[10px] text-gray-500 mt-6 text-center">
+
+                © 2026 유플러스 종로직영점 법인센터. All rights reserved.
+
+            </p>
+
+        </footer>
+
+​
+
+        <!-- 하단 고정 상담 바 (Floating Action Bar) -->
+
+        <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] bg-white/95 backdrop-blur-md border-t border-gray-200 px-3 py-2.5 z-50 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
+
+            <div class="grid grid-cols-3 gap-2">
+
+                <a href="tel:01084001672" class="flex flex-col items-center justify-center bg-gray-900 text-white rounded-xl py-2 active:scale-95 transition">
+
+                    <i class="fa-solid fa-phone text-sm mb-0.5"></i>
+
+                    <span class="text-[11px] font-bold">전화상담</span>
+
+                </a>
+
+                <a href="https://open.kakao.com/o/poRIfQwi" target="_blank" class="flex flex-col items-center justify-center bg-kakao text-[#191919] rounded-xl py-2 active:scale-95 transition">
+
+                    <i class="fa-solid fa-comment text-sm mb-0.5"></i>
+
+                    <span class="text-[11px] font-bold">카톡상담</span>
+
+                </a>
+
+                <a href="https://talk.naver.com/ct/wc053a?frm=mnmb&frm=nmb_detail#nafullscreen" target="_blank" class="flex flex-col items-center justify-center bg-naver text-white rounded-xl py-2 active:scale-95 transition">
+
+                    <span class="font-black text-sm leading-none mb-0.5">N</span>
+
+                    <span class="text-[11px] font-bold">네이버톡톡</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+​
+
+        <!-- 토스트 메시지 (주소 복사 알림용) -->
+
+        <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 bg-gray-900/90 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-300 z-50">
+
+            매장 주소가 복사되었습니다!
+
+        </div>
+
+​
+
+    </div>
+
+​
+
+    <script>
+
+        // 주소 복사 기능 (iFrame 호환)
+
+        function copyAddress() {
+
+            const address = "서울특별시 종로구 종로 117-1";
+
+            const textArea = document.createElement("textarea");
+
+            textArea.value = address;
+
+            textArea.style.position = "fixed";
+
+            textArea.style.left = "-9999px";
+
+            document.body.appendChild(textArea);
+
+            textArea.select();
+
+            try {
+
+                document.execCommand('copy');
+
+                showToast("매장 주소가 복사되었습니다!");
+
+            } catch (err) {
+
+                showToast("주소 복사에 실패했습니다.");
+
+            }
+
+            document.body.removeChild(textArea);
+
+        }
+
+​
+
+        // 토스트 알림 표시
+
+        function showToast(message) {
+
+            const toast = document.getElementById('toast');
+
+            toast.textContent = message;
+
+            toast.classList.remove('opacity-0');
+
+            toast.classList.add('opacity-100');
+
+            setTimeout(() => {
+
+                toast.classList.remove('opacity-100');
+
+                toast.classList.add('opacity-0');
+
+            }, 2200);
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+
+```
